@@ -1,0 +1,85 @@
+<p>example works!</p>
+<!---dynamic binding-->
+<!--
+<h1> HI AMAL</h1>
+<br>
+<h1>hello.....{{Name}}</h1>
+<h2>{{num}}</h2>
+<h2>100+200={{100+200}}</h2>
+<h2>sum:{{num+num}}</h2>
+<h2>Length is:{{Name.length}}</h2>
+<h2>{{Name.toUpperCase()}}</h2>
+<h2>{{Name.toLowerCase()}}</h2>---->
+
+<!---property binging-->
+
+<!--
+<input type="text" value="welcome">
+<br>
+<input type="text" [value]="name">
+<br
+<input type="text" value="{{name}}">-->
+
+
+<!--class binding
+<h1 class="danger"> Clas danger</h1>
+<br>
+<h1 class="success">{{Name}}</h1>
+-->
+<!---
+{{buttonstatus}}
+<br>
+<button (click)="display()">click me</button>
+-->
+
+<!--two way binding
+<input type="text" [(ngModel)]="msg">
+<br>
+<input type="text"[(ngModel)]="msg">--->
+
+<!--structural binding
+<button (click)="display()">click me</button>
+<p ngIf="check"> Condition is true..else case is wrong</p>
+<p ngIf="!check"> Condition is false..else case is wrong</p>
+-->
+
+<!---
+<div *ngIf="check; else d1">
+    Helloo....
+</div>
+<ng-template #d1>
+    <p>hai good morning.......welcome</p>
+</ng-template>
+-->
+
+
+<!--<ng-template *ngIf="check; [ngIfElse]="d1">
+    Helloo....
+</ng-template>
+
+<ng-template #d1>
+    <p>hai good morning.......welcome</p>
+</ng-template>--->
+
+<!---
+<ul>
+    <li *ngFor="let item of stlist">
+        {{item.id}},{{item.name}},{{item.mark}}
+    </li>
+</ul>
+-->
+
+<!--
+<container-element[ngSwitch]="today">
+    <span @ngSwitchCase="0"><h1>Sunday</h1></span>
+        <span @ngSwitchCase="1"><h1>Monday</h1></span>
+
+            <span @ngSwitchCase="2"><h1>Tuesday</h1></span>
+    <span @ngSwitchCase="3"><h1>Wednesday</h1></span>
+
+        <span @ngSwitchCase="4"><h1>thursday</h1></span>
+
+</container-element>
+-->
+<p>Total:{{amount| currency}}</p>
+Formatted and uppercased:{{eventDate| date:'fullDate'|uppercase}}
